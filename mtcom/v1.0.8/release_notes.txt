@@ -1,1 +1,0 @@
-Improved PPPoE expiration, automatic connection tracking, faster sales synchronization, and bug fixes.
