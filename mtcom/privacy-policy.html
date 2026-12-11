@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MTCOM (MikroTik Router Manager)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: rgba(2, 132, 199, 0.10);
+      --accent: #059669;
+      --accent-soft: rgba(5, 150, 105, 0.10);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --border: #273449;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --primary: #38bdf8;
+        --primary-soft: rgba(56, 189, 248, 0.14);
+        --accent: #34d399;
+        --accent-soft: rgba(52, 211, 153, 0.14);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Bengali", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 56px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    .card.highlight {
+      border-color: var(--accent);
+      background: linear-gradient(180deg, var(--accent-soft) 0%, var(--surface) 100%);
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .card.highlight h2 {
+      color: var(--accent);
+    }
+
+    p {
+      margin-bottom: 10px;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 6px 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+    }
+
+    .contact-label {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 3px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="badge">MTCOM • com.mtcom.api</span>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+          <button type="button" class="lang-btn" id="btn-bn" onclick="setLang('bn')">বাংলা</button>
+        </div>
+      </div>
+      <h1 data-en="Privacy Policy for MTCOM" data-bn="MTCOM অ্যাপের প্রাইভেসি পলিসি">Privacy Policy for MTCOM</h1>
+      <p class="meta">
+        <span data-en="Developer: MD MASUD RANA (MASUD TELECOM) • Effective Date: December 6, 2026"
+              data-bn="ডেভেলপার: MD MASUD RANA (MASUD TELECOM) • কার্যকর তারিখ: ৬ ডিসেম্বর, ২০২৬">
+          Developer: MD MASUD RANA (MASUD TELECOM) • Effective Date: December 6, 2026
+        </span>
+      </p>
+    </header>
+
+    <!-- ENGLISH CONTENT -->
+    <main id="content-en">
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          MASUD TELECOM ("we", "our", or "us") built the <strong>MTCOM</strong> Android application
+          (package ID: <code>com.mtcom.api</code>) as a MikroTik RouterOS management, Hotspot voucher,
+          PPPoE administration, and ISP utility app. This Privacy Policy explains what information is
+          collected, how it is used, what stays strictly on your device, and how you can request data deletion.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Information Stored in Cloud (Firebase)</h2>
+        <p>
+          To provide secure sign-in, trial/subscription validation, and single-device license protection,
+          MTCOM uses <strong>Google Firebase Authentication</strong> and <strong>Cloud Firestore</strong>
+          to store only the following minimal account records:
+        </p>
+        <ul>
+          <li><strong>Account Identity:</strong> Firebase User ID (UID), Google email address, display name, and Google profile photo URL.</li>
+          <li><strong>Device Binding &amp; Licensing:</strong> A device identifier (<code>boundDeviceId</code>), device model name, subscription/trial plan status, expiration timestamps, and server sync timestamps.</li>
+          <li><strong>Payment Verification Details (Optional):</strong> If you manually submit a subscription verification request, we store your submitted sender number, Transaction ID (<code>TrxID</code>), selected plan code, and timestamp for administrative review.</li>
+        </ul>
+      </section>
+
+      <section class="card highlight">
+        <h2>3. Router &amp; Customer Data That Never Leaves Your Phone</h2>
+        <p>
+          Your operational MikroTik router data is <strong>100% private and stored strictly locally on your device</strong>.
+          MTCOM connects directly from your phone to your MikroTik router over local/VPN/direct network sockets.
+          We <strong>never upload, proxy, or collect</strong>:
+        </p>
+        <ul>
+          <li>MikroTik Router IP addresses, hostnames, ports, API usernames, or passwords.</li>
+          <li>Hotspot users, PPPoE secrets, profiles, IP bindings, active sessions, or router logs.</li>
+          <li>Generated voucher batches, sales reports, custom logos, or voucher print templates.</li>
+          <li>Your local 4-digit app PIN or biometric unlock status.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. App Permissions &amp; Device Features</h2>
+        <ul>
+          <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to communicate directly with your MikroTik router and verify Firebase authentication/subscription status.</li>
+          <li><strong>Legacy Storage (<code>WRITE_EXTERNAL_STORAGE</code>, Android 9 / API 28 and below only):</strong> Used solely when you explicitly export voucher PDFs or CSV files on older Android devices. On Android 10 and above, system share sheets and scoped storage are used without storage permissions.</li>
+          <li><strong>Biometric Unlock:</strong> Handled exclusively by the Android operating system's BiometricPrompt API. MTCOM never reads, processes, or stores fingerprint or facial biometric data.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Data Sharing &amp; Third-Party Services</h2>
+        <p>
+          We do <strong>not</strong> sell, rent, or trade your personal information, and MTCOM contains
+          <strong>no third-party advertising SDKs</strong>. Account authentication and subscription records
+          are processed securely using Google Firebase services under Google's privacy and security standards.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Data Security &amp; Retention</h2>
+        <p>
+          All cloud communication between MTCOM and Firebase is encrypted in transit via HTTPS/TLS, and
+          Firestore access is restricted by strict user-authenticated security rules. Account data is
+          retained while your account remains active or until you request deletion.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Account &amp; Data Deletion Request</h2>
+        <p>
+          You can delete all locally stored router profiles, templates, and preferences at any time by
+          clearing the app's storage or uninstalling MTCOM from your phone.
+        </p>
+        <p>
+          To request permanent deletion of your cloud account (Firebase Authentication record, Firestore user
+          profile, device binding, and any submitted payment verification records), please contact us using
+          your registered email address at <a href="mailto:masud6019@gmail.com">masud6019@gmail.com</a> or
+          via WhatsApp at <a href="https://wa.me/8801766732673">+8801766732673</a> with the subject
+          <em>"MTCOM Account Deletion Request"</em>. Verified requests are completed within 7 business days.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Children's Privacy</h2>
+        <p>
+          MTCOM is a professional network and ISP administration tool intended for adult network operators.
+          It is not directed to children under the age of 13, and we do not knowingly collect personal
+          information from children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Changes to This Policy &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any updates will be published on this page
+          with a revised effective date. If you have any questions regarding privacy or security, contact us:
+        </p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Developer / Company</div>
+            <div>MD MASUD RANA — MASUD TELECOM (MTCOM)</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Email</div>
+            <div><a href="mailto:masud6019@gmail.com">masud6019@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Phone / WhatsApp</div>
+            <div><a href="https://wa.me/8801766732673">+8801766732673</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Telephone / Social</div>
+            <div>+8809696-732673 • <a href="https://www.facebook.com/masud673" target="_blank" rel="noopener">facebook.com/masud673</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BENGALI CONTENT -->
+    <main id="content-bn" class="hidden">
+      <section class="card">
+        <h2>১. পরিচিতি</h2>
+        <p>
+          MASUD TELECOM ("আমরা") <strong>MTCOM</strong> অ্যান্ড্রয়েড অ্যাপ্লিকেশনটি
+          (প্যাকেজ আইডি: <code>com.mtcom.api</code>) MikroTik RouterOS ম্যানেজমেন্ট, হটস্পট ভাউচার,
+          PPPoE এবং ISP পরিচালনার জন্য তৈরি করেছে। এই প্রাইভেসি পলিসিতে অ্যাপটি কী তথ্য ব্যবহার করে,
+          কী তথ্য ফোনের ভেতরেই থাকে এবং কীভাবে আপনি তথ্য মুছে ফেলার অনুরোধ করতে পারবেন তা উল্লেখ করা হয়েছে।
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>২. ক্লাউডে (Firebase) সংরক্ষিত তথ্য</h2>
+        <p>
+          নিরাপদ লগইন, ট্রায়াল/সাবস্ক্রিপশন যাচাই ও সিঙ্গেল-ডিভাইস সুরক্ষার জন্য MTCOM-এ
+          <strong>Google Firebase Authentication</strong> ও <strong>Cloud Firestore</strong>-এ শুধু
+          নিম্নোক্ত ন্যূনতম তথ্য সংরক্ষিত হয়:
+        </p>
+        <ul>
+          <li><strong>অ্যাকাউন্ট তথ্য:</strong> Firebase ইউজার আইডি (UID), Google ইমেইল ঠিকানা, নাম এবং প্রোফাইল ছবির URL।</li>
+          <li><strong>ডিভাইস ও লাইসেন্স তথ্য:</strong> ডিভাইস আইডি (<code>boundDeviceId</code>), ফোনের মডেল, সাবস্ক্রিপশন/ট্রায়াল প্ল্যান, মেয়াদের তারিখ ও সিঙ্ক সময়।</li>
+          <li><strong>পেমেন্ট ভেরিফিকেশন তথ্য (ঐচ্ছিক):</strong> সাবস্ক্রিপশন অ্যাক্টিভেশনের জন্য আপনি ম্যানুয়ালি পেমেন্ট রিকোয়েস্ট জমা দিলে প্রেরকের নম্বর, <code>TrxID</code> এবং প্ল্যানের তথ্য যাচাইয়ের জন্য সংরক্ষিত হয়।</li>
+        </ul>
+      </section>
+
+      <section class="card highlight">
+        <h2>৩. যেসব তথ্য ১০০% আপনার ফোনেই থাকে (সার্ভারে যায় না)</h2>
+        <p>
+          আপনার MikroTik রাউটারের সব অপারেশনাল তথ্য <strong>শুধুমাত্র আপনার ফোনের লোকাল স্টোরেজে থাকে</strong>
+          এবং ফোন থেকে সরাসরি নেটওয়ার্ক সকেটের মাধ্যমে রাউটারের সাথে সংযোগ হয়। আমরা কখনোই সংগ্রহ বা আপলোড করি না:
+        </p>
+        <ul>
+          <li>MikroTik রাউটারের IP ঠিকানা, পোর্ট, ইউজারনেম বা পাসওয়ার্ড।</li>
+          <li>হটস্পট ইউজার, PPPoE সিক্রেট, প্রোফাইল, IP বাইন্ডিং বা অ্যাক্টিভ সেশন তালিকা।</li>
+          <li>তৈরি করা ভাউচার, সেলস রিপোর্ট, কাস্টম লোগো বা প্রিন্ট টেমপ্লেট।</li>
+          <li>আপনার লোকাল ৪-ডিজিট PIN বা বায়োমেট্রিক লক তথ্য।</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>৪. অ্যাপ পারমিশন ও ডিভাইস ফিচার</h2>
+        <ul>
+          <li><strong>ইন্টারনেট ও নেটওয়ার্ক স্টেট (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> রাউটারের সাথে সরাসরি সংযোগ ও Firebase-এ সাবস্ক্রিপশন যাচাইয়ের জন্য ব্যবহৃত হয়।</li>
+          <li><strong>পুরোনো স্টোরেজ পারমিশন (<code>WRITE_EXTERNAL_STORAGE</code>, শুধু Android 9 বা নিচের ভার্সনে):</strong> শুধুমাত্র ইউজার ভাউচার PDF/CSV সেভ করতে চাইলে ব্যবহৃত হয়।</li>
+          <li><strong>বায়োমেট্রিক আনলক:</strong> সম্পূর্ণভাবে Android সিস্টেমের BiometricPrompt দ্বারা পরিচালিত হয়; অ্যাপ কোনো ফিঙ্গারপ্রিন্ট ডাটা সংরক্ষণ করে না।</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>৫. ডাটা শেয়ারিং ও তৃতীয় পক্ষ</h2>
+        <p>
+          আমরা কারও ব্যক্তিগত বা রাউটারের তথ্য বিক্রি বা তৃতীয় পক্ষের কাছে শেয়ার করি না এবং এই অ্যাপে
+          কোনো বিজ্ঞাপন (Ad SDK) নেই। শুধু লগইন ও সাবস্ক্রিপশন যাচাইয়ের জন্য Google Firebase ব্যবহৃত হয়।
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>৬. নিরাপত্তা ও ডাটা সংরক্ষণ সময়সীমা</h2>
+        <p>
+          Firebase-এর সাথে সব যোগাযোগ এনক্রিপ্টেড (HTTPS/TLS) এবং কঠোর Firestore Security Rules দিয়ে সুরক্ষিত।
+          অ্যাকাউন্ট সক্রিয় থাকা পর্যন্ত অথবা আপনি ডিলিট অনুরোধ না করা পর্যন্ত অ্যাকাউন্ট তথ্য সংরক্ষিত থাকে।
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>৭. অ্যাকাউন্ট ও ডাটা ডিলিট করার নিয়ম</h2>
+        <p>
+          অ্যাপ আনইনস্টল করলে বা অ্যাপ স্টোরেজ ক্লিয়ার করলে ফোনে সংরক্ষিত সব রাউটার ও লোকাল ডাটা সাথে সাথে মুছে যায়।
+        </p>
+        <p>
+          ক্লাউড অ্যাকাউন্ট (Firebase Auth ও Firestore সাবস্ক্রিপশন/পেমেন্ট রেকর্ড) স্থায়ীভাবে মুছে ফেলতে চাইলে
+          আপনার রেজিস্টার্ড ইমেইল উল্লেখ করে <a href="mailto:masud6019@gmail.com">masud6019@gmail.com</a>
+          ঠিকানায় ইমেইল অথবা <a href="https://wa.me/8801766732673">+8801766732673</a> নম্বরে WhatsApp করুন।
+          যাচাই সাপেক্ষে ৭ কর্মদিবসের মধ্যে ডাটা মুছে ফেলা হবে।
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>৮. শিশুদের গোপনীয়তা</h2>
+        <p>
+          MTCOM একটি নেটওয়ার্ক ও ISP পরিচালনার টুল, যা প্রাপ্তবয়স্ক অ্যাডমিনিস্ট্রেটরদের জন্য তৈরি।
+          ১৩ বছরের কম বয়সী শিশুদের জন্য এটি প্রযোজ্য নয়।
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>৯. নীতিমালা পরিবর্তন ও যোগাযোগ</h2>
+        <p>
+          প্রয়োজনে এই প্রাইভেসি পলিসি আপডেট করা হতে পারে এবং নতুন তারিখসহ এই পেজে প্রকাশিত হবে। যেকোনো প্রশ্নে যোগাযোগ করুন:
+        </p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">ডেভেলপার ও প্রতিষ্ঠান</div>
+            <div>MD MASUD RANA — MASUD TELECOM (MTCOM)</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">ইমেইল</div>
+            <div><a href="mailto:masud6019@gmail.com">masud6019@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">ফোন / হোয়াটসঅ্যাপ</div>
+            <div><a href="https://wa.me/8801766732673">+8801766732673</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">টেলিফোন ও ফেসবুক</div>
+            <div>+8809696-732673 • <a href="https://www.facebook.com/masud673" target="_blank" rel="noopener">facebook.com/masud673</a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 MASUD TELECOM (MTCOM). All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var enMain = document.getElementById('content-en');
+      var bnMain = document.getElementById('content-bn');
+      var btnEn = document.getElementById('btn-en');
+      var btnBn = document.getElementById('btn-bn');
+      var nodes = document.querySelectorAll('[data-en][data-bn]');
+
+      if (lang === 'bn') {
+        enMain.classList.add('hidden');
+        bnMain.classList.remove('hidden');
+        btnEn.classList.remove('active');
+        btnBn.classList.add('active');
+        document.documentElement.lang = 'bn';
+      } else {
+        bnMain.classList.add('hidden');
+        enMain.classList.remove('hidden');
+        btnBn.classList.remove('active');
+        btnEn.classList.add('active');
+        document.documentElement.lang = 'en';
+      }
+
+      nodes.forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+    }
+  </script>
+</body>
+</html>
